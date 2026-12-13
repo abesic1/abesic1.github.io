@@ -175,11 +175,12 @@ p { margin: 0 0 .9em; }
   letter-spacing: .04em;
 }
 
-.carousel { position: relative; }
+.carousel { position: relative; margin-bottom: 10px; }
 .slides { display: grid; }
 .slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility .35s; box-shadow: 3px 3px 0 var(--ink); }
 .slide.is-on { opacity: 1; visibility: visible; }
 .slide img { aspect-ratio: 1 !important; }
+.slide2 img { aspect-ratio: 4/5 !important; }
 .arrow {
   position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
   width: 28px; height: 28px; padding: 0; border-radius: 50%;
